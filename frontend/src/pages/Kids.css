@@ -1,0 +1,180 @@
+/* Kids Page - Playful & Colorful */
+.kids-hero {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.kids-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-kids-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px 50px;
+    border-radius: 50px;
+    /* Playful rounded shape */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-kids-text h2 {
+    font-size: 36px;
+    color: #ff6f00;
+    /* Orange */
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.hero-kids-text p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.kids-btn {
+    background: #ff6f00;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Age Circles */
+.kids-categories-section {
+    padding: 50px 5%;
+    background-color: #fff8e1;
+    /* Light yellow bg */
+    text-align: center;
+}
+
+.kids-grid-circle {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.k-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid #ffca28;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.k-circle:hover {
+    transform: scale(1.1);
+    background: #ffca28;
+}
+
+.k-circle span {
+    font-weight: bold;
+    color: #333;
+    font-size: 18px;
+}
+
+/* Cards */
+.kids-featured {
+    padding: 60px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.kids-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.kids-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.kids-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.kids-card:hover img {
+    transform: scale(1.05);
+}
+
+.k-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.k-info h4 {
+    color: #d81b60;
+    /* Pinkish */
+    margin-bottom: 5px;
+}
+
+/* Toy Banner */
+.toy-banner {
+    background: #e1f5fe;
+    /* Light blue */
+    padding: 50px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.toy-banner h3 {
+    font-size: 32px;
+    color: #0288d1;
+    margin-bottom: 10px;
+}
+
+.toys-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.toys-images img {
+    border-radius: 10px;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .kids-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toys-images {
+        flex-direction: column;
+        align-items: center;
+    }
+}

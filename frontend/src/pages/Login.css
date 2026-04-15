@@ -1,0 +1,116 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.login-box {
+    background-color: white;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+}
+
+.login-box h2 {
+    margin-bottom: 0.5rem;
+    color: #2c4152;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.login-subtitle {
+    display: block;
+    margin-bottom: 2.5rem;
+    color: #666;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #444;
+    font-weight: 600;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #eee;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    outline: none;
+    background-color: #fafafa;
+}
+
+.form-group input:focus {
+    border-color: #2c4152;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(44, 65, 82, 0.1);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 1rem;
+    background: #2c4152;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.login-btn:hover {
+    background: #1a2833;
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(44, 65, 82, 0.3);
+}
+
+.footer-links {
+    margin-top: 1.5rem;
+    font-size: 13px;
+    color: #888;
+}
+
+.footer-links a {
+    color: #2c4152;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}

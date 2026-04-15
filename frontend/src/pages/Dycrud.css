@@ -1,0 +1,180 @@
+/* Enterprise-Grade Professional CSS */
+:root {
+  --border-subtle: #e2e8f0;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --brand-primary: #2563eb;
+  --brand-success: #10b981;
+  --brand-danger: #ef4444;
+}
+
+body {
+  background-color: #f8fafc; /* Professional light gray background */
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2::before {
+  content: "";
+  width: 4px;
+  height: 24px;
+  background: var(--brand-primary);
+  border-radius: 4px;
+}
+
+/* Form Styling - Enterprise Look */
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  background: var(--bg-surface);
+  padding: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 32px;
+}
+
+.student-form input {
+  font-size: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  color: var(--text-primary);
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.student-form input::placeholder {
+  color: #94a3b8;
+}
+
+.student-form input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 1px var(--brand-primary);
+}
+
+.btn-container {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* Buttons */
+button {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.btn-submit {
+  background-color: var(--brand-primary);
+  color: white;
+}
+
+.btn-submit:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-cancel {
+  background-color: white;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.btn-cancel:hover {
+  background-color: #f1f5f9;
+  color: var(--text-primary);
+}
+
+/* Data Table - Modern Clean */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden; /* Round corners ke liye */
+}
+
+.student-table th {
+  background-color: #f8fafc;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 24px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.student-table td {
+  padding: 16px 24px;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--text-primary);
+}
+
+.student-table tr:hover {
+  background-color: #fbfcfe;
+}
+
+/* Action Buttons in Table */
+.btn-edit, .btn-delete {
+  font-size: 12px;
+  padding: 6px 12px;
+  background: transparent;
+}
+
+.btn-edit {
+  color: var(--brand-primary);
+  border: 1px solid #dbeafe;
+}
+
+.btn-edit:hover {
+  background: #eff6ff;
+}
+
+.btn-delete {
+  color: var(--brand-danger);
+  border: 1px solid #fee2e2;
+  margin-left: 8px;
+}
+
+.btn-delete:hover {
+  background: #fef2f2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+}

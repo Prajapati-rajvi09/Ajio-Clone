@@ -1,0 +1,286 @@
+/* Men's Page Specifics */
+.men-hero {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.men-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-content-left {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  color: white;
+  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.6);
+}
+
+.banner-content-left h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #88989c;
+}
+
+.banner-content-left p {
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+.cta-btn {
+  background: white;
+  color: #333;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background: #f1f1f1;
+}
+
+/* Bank Strip */
+.bank-offer-strip {
+  background-color: #f1f8e9;
+  color: #2e7d32;
+  text-align: center;
+  padding: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-bottom: 1px dashed #c5e1a5;
+}
+
+/* Promo Section */
+.promo-section {
+  padding: 60px 5%;
+}
+
+.promo-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.promo-img {
+  flex: 1;
+}
+
+.promo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.promo-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.promo-text.dark {
+  background-color: #222;
+  color: white;
+}
+
+.promo-text h3 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.promo-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+.outline-btn {
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.outline-btn:hover {
+  background: white;
+  color: #222;
+}
+
+/* Grid Layout */
+.grid-section {
+    padding: 60px 5%;
+    background: #fdfdfd;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-item-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.product-item-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-img-wrapper {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-item-card:hover .product-img-wrapper img {
+    transform: scale(1.1);
+}
+
+.product-info-box {
+    padding: 20px;
+}
+
+.product-info-box h4 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.prod-desc {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.price-tag {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.current-price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #111;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.add-cart-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2c4152;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-cart-btn:hover {
+    background: #1a2a38;
+}
+
+/* Brands Grid (Previous) */
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.brand-card {
+  position: relative;
+  height: 350px;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.brand-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.brand-card:hover img {
+  transform: scale(1.05);
+}
+
+.brand-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 20px;
+  text-align: center;
+}
+
+.brand-overlay span {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .promo-container {
+    flex-direction: column;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner-content-left h2 {
+    font-size: 32px;
+  }
+}
